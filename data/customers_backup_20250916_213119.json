@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cust_002",
+    "name": "प्रिया शर्मा",
+    "phone_number": "+18723680994",
+    "email": "priya.sharma@example.com",
+    "questions": [
+      "हमारी ग्राहक सेवा की रेटिंग कैसी है?",
+      "आपको कौन सी सुविधा सबसे अच्छी लगी?",
+      "भविष्य में आप कौन से सुधार चाहेंगे?"
+    ],
+    "priority": 2,
+    "created_at": "2025-09-10 10:15:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Customer satisfaction survey in Hindi"
+  },
+  {
+    "id": "cust_003",
+    "name": "Mike Davis",
+    "phone_number": "+15555551003",
+    "email": "mike.davis@example.com",
+    "questions": [
+      "Did you find our setup process easy to follow?",
+      "How likely are you to continue using our service?",
+      "What other products are you interested in?"
+    ],
+    "priority": 3,
+    "created_at": "2025-09-10 10:30:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "New customer onboarding survey"
+  },
+  {
+    "id": "cust_004",
+    "name": "Sarah Johnson",
+    "phone_number": "+15555551004",
+    "email": "sarah.johnson@example.com",
+    "questions": [
+      "How would you rate your overall experience?",
+      "What features do you use most frequently?",
+      "Would you recommend us to others?"
+    ],
+    "priority": 2,
+    "created_at": "2025-09-10 10:45:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Product usage feedback survey"
+  },
+  {
+    "id": "cust_005",
+    "name": "अमित पटेल",
+    "phone_number": "+15555551005",
+    "email": "amit.patel@example.com",
+    "questions": [
+      "आपका समग्र अनुभव कैसा रहा?",
+      "हमारे कौन से फीचर्स आपको सबसे उपयोगी लगे?",
+      "मूल्य निर्धारण के बारे में आपकी क्या राय है?"
+    ],
+    "priority": 1,
+    "created_at": "2025-09-10 11:00:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Premium customer feedback in Hindi"
+  },
+  {
+    "id": "cust_006",
+    "name": "Jennifer Lee",
+    "phone_number": "+15555551006",
+    "email": "jennifer.lee@example.com",
+    "questions": [
+      "How satisfied are you with our customer support?",
+      "Which communication channel do you prefer?",
+      "Any suggestions for improving our service?"
+    ],
+    "priority": 2,
+    "created_at": "2025-09-10 11:15:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Support experience feedback"
+  },
+  {
+    "id": "cust_007",
+    "name": "रोहित गुप्ता",
+    "phone_number": "+15555551007",
+    "email": "rohit.gupta@example.com",
+    "questions": [
+      "क्या हमारा मोबाइल ऐप उपयोग में आसान है?",
+      "आपको कौन सी नई सुविधाएं चाहिए?",
+      "तकनीकी सहायता की गुणवत्ता कैसी है?"
+    ],
+    "priority": 3,
+    "created_at": "2025-09-10 11:30:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Mobile app user experience survey"
+  },
+  {
+    "id": "cust_008",
+    "name": "David Wilson",
+    "phone_number": "+15555551008",
+    "email": "david.wilson@example.com",
+    "questions": [
+      "How easy was it to get started with our platform?",
+      "What challenges did you face during onboarding?",
+      "How can we improve the user experience?"
+    ],
+    "priority": 1,
+    "created_at": "2025-09-10 11:45:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Enterprise customer onboarding feedback"
+  },
+  {
+    "id": "cust_009",
+    "name": "अनीता सिंह",
+    "phone_number": "+15555551009",
+    "email": "anita.singh@example.com",
+    "questions": [
+      "हमारी सेवाओं की गुणवत्ता के बारे में आपकी राय क्या है?",
+      "क्या आपको कोई तकनीकी समस्या आई है?",
+      "आप किस आधार पर हमें रेटिंग देंगे?"
+    ],
+    "priority": 2,
+    "created_at": "2025-09-10 12:00:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Service quality assessment in Hindi"
+  },
+  {
+    "id": "cust_010",
+    "name": "Robert Brown",
+    "phone_number": "+15555551010",
+    "email": "robert.brown@example.com",
+    "questions": [
+      "How competitive is our pricing compared to alternatives?",
+      "What value do you get from our premium features?",
+      "Would you consider upgrading your plan?"
+    ],
+    "priority": 1,
+    "created_at": "2025-09-10 12:15:00+00:00",
+    "attempts": 0,
+    "max_attempts": 3,
+    "notes": "Pricing and value proposition survey"
+  }
+]

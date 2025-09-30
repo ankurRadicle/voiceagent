@@ -1,0 +1,79 @@
+{
+  "text": "Pre feature \u0905\u091a\u094d\u091b\u0947 \u0939\u0948\u0902, cost \u0925\u094b\u0921\u093c\u0940 \u0915\u092e \u0915\u0940 \u091c\u093e \u0938\u0915\u0924\u0940 \u0939\u0948.",
+  "confidence": 0.96533203,
+  "language": "en",
+  "duration": 4.1111875,
+  "provider": "deepgram",
+  "timestamp": "2025-09-19T19:44:41.744567",
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 0.24,
+      "text": "pre",
+      "confidence": 0.38183594
+    },
+    {
+      "start": 0.24,
+      "end": 0.74,
+      "text": "feature",
+      "confidence": 0.8598633
+    },
+    {
+      "start": 1.1999999,
+      "end": 1.48,
+      "text": "\u0905\u091a\u094d\u091b\u0947",
+      "confidence": 0.9267578
+    },
+    {
+      "start": 1.48,
+      "end": 1.76,
+      "text": "\u0939\u0948\u0902",
+      "confidence": 0.90478516
+    },
+    {
+      "start": 1.76,
+      "end": 2.1599998,
+      "text": "cost",
+      "confidence": 0.984375
+    },
+    {
+      "start": 2.1599998,
+      "end": 2.48,
+      "text": "\u0925\u094b\u0921\u093c\u0940",
+      "confidence": 0.7817383
+    },
+    {
+      "start": 2.48,
+      "end": 2.72,
+      "text": "\u0915\u092e",
+      "confidence": 0.99121094
+    },
+    {
+      "start": 2.72,
+      "end": 2.8799999,
+      "text": "\u0915\u0940",
+      "confidence": 0.9941406
+    },
+    {
+      "start": 2.8799999,
+      "end": 3.04,
+      "text": "\u091c\u093e",
+      "confidence": 0.9951172
+    },
+    {
+      "start": 3.04,
+      "end": 3.36,
+      "text": "\u0938\u0915\u0924\u0940",
+      "confidence": 0.9921875
+    },
+    {
+      "start": 3.36,
+      "end": 3.86,
+      "text": "\u0939\u0948",
+      "confidence": 0.96533203
+    }
+  ],
+  "file_name": "cust_005_q2_REb14426b183c28883d4e4bb4b79d9ff86.wav",
+  "file_size": 65824,
+  "cached_at": "2025-09-19T14:44:41.747074"
+}

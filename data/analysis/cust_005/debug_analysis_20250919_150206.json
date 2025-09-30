@@ -1,0 +1,234 @@
+{
+  "success": true,
+  "customer_id": "cust_005",
+  "recordings_found": 3,
+  "recordings_processed": 3,
+  "cache_usage": {
+    "cached_transcriptions": 3,
+    "new_api_calls": 0,
+    "failed_transcriptions": 0,
+    "cache_hit_rate": "100.0%"
+  },
+  "recording_files": [
+    "cust_005_q0_RE0e21d430e57120c0b51a0596d3d96ae0.wav",
+    "cust_005_q1_RE7a30ca10b8f2e44cfcc97c5c20295bd6.wav",
+    "cust_005_q2_REb14426b183c28883d4e4bb4b79d9ff86.wav"
+  ],
+  "transcription_results": [
+    {
+      "success": true,
+      "text": "Overall positive, but improvement was up there.",
+      "confidence": 0.7191879,
+      "language": "en",
+      "duration": 5.7601876,
+      "provider": "deepgram",
+      "timestamp": "2025-09-19T19:44:40.199911",
+      "segments": [
+        {
+          "start": 1.68,
+          "end": 2.0,
+          "text": "overall",
+          "confidence": 0.95690435
+        },
+        {
+          "start": 2.0,
+          "end": 2.8799999,
+          "text": "positive",
+          "confidence": 0.7191879
+        },
+        {
+          "start": 3.12,
+          "end": 3.6799998,
+          "text": "but",
+          "confidence": 0.9942064
+        },
+        {
+          "start": 4.24,
+          "end": 5.04,
+          "text": "improvement",
+          "confidence": 0.55741787
+        },
+        {
+          "start": 5.04,
+          "end": 5.44,
+          "text": "was",
+          "confidence": 0.43999428
+        },
+        {
+          "start": 5.44,
+          "end": 5.6,
+          "text": "up",
+          "confidence": 0.21146038
+        },
+        {
+          "start": 5.6,
+          "end": 5.7599998,
+          "text": "there",
+          "confidence": 0.90512824
+        }
+      ],
+      "source": "cached",
+      "file": "cust_005_q0_RE0e21d430e57120c0b51a0596d3d96ae0.wav",
+      "cached_at": "2025-09-19T14:44:40.200853",
+      "cache_file": "/var/projects/radicle/voiceagent/data/transcriptions/cust_005/cust_005_q0_RE0e21d430e57120c0b51a0596d3d96ae0.json"
+    },
+    {
+      "success": true,
+      "text": "Job searching \u0914\u0930 talk to customer.",
+      "confidence": 0.9970703,
+      "language": "en",
+      "duration": 5.3594375,
+      "provider": "deepgram",
+      "timestamp": "2025-09-19T19:44:41.064784",
+      "segments": [
+        {
+          "start": 0.16,
+          "end": 0.48,
+          "text": "job",
+          "confidence": 0.9506836
+        },
+        {
+          "start": 0.48,
+          "end": 0.98,
+          "text": "searching",
+          "confidence": 0.9980469
+        },
+        {
+          "start": 4.0,
+          "end": 4.3199997,
+          "text": "\u0914\u0930",
+          "confidence": 0.86572266
+        },
+        {
+          "start": 4.3199997,
+          "end": 4.64,
+          "text": "talk",
+          "confidence": 0.9970703
+        },
+        {
+          "start": 4.64,
+          "end": 4.88,
+          "text": "to",
+          "confidence": 0.9980469
+        },
+        {
+          "start": 4.88,
+          "end": 5.3594375,
+          "text": "customer",
+          "confidence": 0.99560547
+        }
+      ],
+      "source": "cached",
+      "file": "cust_005_q1_RE7a30ca10b8f2e44cfcc97c5c20295bd6.wav",
+      "cached_at": "2025-09-19T14:44:41.067359",
+      "cache_file": "/var/projects/radicle/voiceagent/data/transcriptions/cust_005/cust_005_q1_RE7a30ca10b8f2e44cfcc97c5c20295bd6.json"
+    },
+    {
+      "success": true,
+      "text": "Pre feature \u0905\u091a\u094d\u091b\u0947 \u0939\u0948\u0902, cost \u0925\u094b\u0921\u093c\u0940 \u0915\u092e \u0915\u0940 \u091c\u093e \u0938\u0915\u0924\u0940 \u0939\u0948.",
+      "confidence": 0.96533203,
+      "language": "en",
+      "duration": 4.1111875,
+      "provider": "deepgram",
+      "timestamp": "2025-09-19T19:44:41.744567",
+      "segments": [
+        {
+          "start": 0.08,
+          "end": 0.24,
+          "text": "pre",
+          "confidence": 0.38183594
+        },
+        {
+          "start": 0.24,
+          "end": 0.74,
+          "text": "feature",
+          "confidence": 0.8598633
+        },
+        {
+          "start": 1.1999999,
+          "end": 1.48,
+          "text": "\u0905\u091a\u094d\u091b\u0947",
+          "confidence": 0.9267578
+        },
+        {
+          "start": 1.48,
+          "end": 1.76,
+          "text": "\u0939\u0948\u0902",
+          "confidence": 0.90478516
+        },
+        {
+          "start": 1.76,
+          "end": 2.1599998,
+          "text": "cost",
+          "confidence": 0.984375
+        },
+        {
+          "start": 2.1599998,
+          "end": 2.48,
+          "text": "\u0925\u094b\u0921\u093c\u0940",
+          "confidence": 0.7817383
+        },
+        {
+          "start": 2.48,
+          "end": 2.72,
+          "text": "\u0915\u092e",
+          "confidence": 0.99121094
+        },
+        {
+          "start": 2.72,
+          "end": 2.8799999,
+          "text": "\u0915\u0940",
+          "confidence": 0.9941406
+        },
+        {
+          "start": 2.8799999,
+          "end": 3.04,
+          "text": "\u091c\u093e",
+          "confidence": 0.9951172
+        },
+        {
+          "start": 3.04,
+          "end": 3.36,
+          "text": "\u0938\u0915\u0924\u0940",
+          "confidence": 0.9921875
+        },
+        {
+          "start": 3.36,
+          "end": 3.86,
+          "text": "\u0939\u0948",
+          "confidence": 0.96533203
+        }
+      ],
+      "source": "cached",
+      "file": "cust_005_q2_REb14426b183c28883d4e4bb4b79d9ff86.wav",
+      "cached_at": "2025-09-19T14:44:41.747074",
+      "cache_file": "/var/projects/radicle/voiceagent/data/transcriptions/cust_005/cust_005_q2_REb14426b183c28883d4e4bb4b79d9ff86.json"
+    }
+  ],
+  "combined_transcription": "\n[File: cust_005_q0_RE0e21d430e57120c0b51a0596d3d96ae0.wav]\nOverall positive, but improvement was up there.\n\n[File: cust_005_q1_RE7a30ca10b8f2e44cfcc97c5c20295bd6.wav]\nJob searching \u0914\u0930 talk to customer.\n\n[File: cust_005_q2_REb14426b183c28883d4e4bb4b79d9ff86.wav]\nPre feature \u0905\u091a\u094d\u091b\u0947 \u0939\u0948\u0902, cost \u0925\u094b\u0921\u093c\u0940 \u0915\u092e \u0915\u0940 \u091c\u093e \u0938\u0915\u0924\u0940 \u0939\u0948.\n",
+  "questions_used": [
+    "\u0906\u092a\u0915\u093e \u0938\u092e\u0917\u094d\u0930 \u0905\u0928\u0941\u092d\u0935 \u0915\u0948\u0938\u093e \u0930\u0939\u093e?",
+    "\u0939\u092e\u093e\u0930\u0947 \u0915\u094c\u0928 \u0938\u0947 \u092b\u0940\u091a\u0930\u094d\u0938 \u0906\u092a\u0915\u094b \u0938\u092c\u0938\u0947 \u0909\u092a\u092f\u094b\u0917\u0940 \u0932\u0917\u0947?",
+    "\u092e\u0942\u0932\u094d\u092f \u0928\u093f\u0930\u094d\u0927\u093e\u0930\u0923 \u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u0906\u092a\u0915\u0940 \u0915\u094d\u092f\u093e \u0930\u093e\u092f \u0939\u0948?"
+  ],
+  "satisfaction_analysis": {
+    "success": true,
+    "satisfaction_score": 7.2,
+    "sentiment": "mixed",
+    "confidence": 0.88,
+    "key_insights": [
+      "Overall experience is positive but the customer sees room for improvement.",
+      "Most useful features are job searching and the ability to talk to customers.",
+      "Features are appreciated, but the pricing is considered slightly high and could be reduced."
+    ],
+    "question_responses": {
+      "1": "Positive overall experience with a note that improvement is needed.",
+      "2": "Customer finds job searching and talk-to-customer features most useful.",
+      "3": "Customer likes the features but feels the cost could be lower."
+    },
+    "provider": "novita",
+    "timestamp": "2025-09-19T20:02:06.941398",
+    "processing_time": 2.3411662578582764
+  },
+  "processing_timestamp": "2025-09-19T15:02:06.942743"
+}

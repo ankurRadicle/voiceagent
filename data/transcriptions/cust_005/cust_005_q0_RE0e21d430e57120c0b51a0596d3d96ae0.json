@@ -1,0 +1,55 @@
+{
+  "text": "Overall positive, but improvement was up there.",
+  "confidence": 0.7191879,
+  "language": "en",
+  "duration": 5.7601876,
+  "provider": "deepgram",
+  "timestamp": "2025-09-19T19:44:40.199911",
+  "segments": [
+    {
+      "start": 1.68,
+      "end": 2.0,
+      "text": "overall",
+      "confidence": 0.95690435
+    },
+    {
+      "start": 2.0,
+      "end": 2.8799999,
+      "text": "positive",
+      "confidence": 0.7191879
+    },
+    {
+      "start": 3.12,
+      "end": 3.6799998,
+      "text": "but",
+      "confidence": 0.9942064
+    },
+    {
+      "start": 4.24,
+      "end": 5.04,
+      "text": "improvement",
+      "confidence": 0.55741787
+    },
+    {
+      "start": 5.04,
+      "end": 5.44,
+      "text": "was",
+      "confidence": 0.43999428
+    },
+    {
+      "start": 5.44,
+      "end": 5.6,
+      "text": "up",
+      "confidence": 0.21146038
+    },
+    {
+      "start": 5.6,
+      "end": 5.7599998,
+      "text": "there",
+      "confidence": 0.90512824
+    }
+  ],
+  "file_name": "cust_005_q0_RE0e21d430e57120c0b51a0596d3d96ae0.wav",
+  "file_size": 92208,
+  "cached_at": "2025-09-19T14:44:40.200853"
+}

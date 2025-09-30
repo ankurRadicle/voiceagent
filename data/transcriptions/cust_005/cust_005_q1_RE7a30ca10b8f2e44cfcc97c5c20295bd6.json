@@ -1,0 +1,49 @@
+{
+  "text": "Job searching \u0914\u0930 talk to customer.",
+  "confidence": 0.9970703,
+  "language": "en",
+  "duration": 5.3594375,
+  "provider": "deepgram",
+  "timestamp": "2025-09-19T19:44:41.064784",
+  "segments": [
+    {
+      "start": 0.16,
+      "end": 0.48,
+      "text": "job",
+      "confidence": 0.9506836
+    },
+    {
+      "start": 0.48,
+      "end": 0.98,
+      "text": "searching",
+      "confidence": 0.9980469
+    },
+    {
+      "start": 4.0,
+      "end": 4.3199997,
+      "text": "\u0914\u0930",
+      "confidence": 0.86572266
+    },
+    {
+      "start": 4.3199997,
+      "end": 4.64,
+      "text": "talk",
+      "confidence": 0.9970703
+    },
+    {
+      "start": 4.64,
+      "end": 4.88,
+      "text": "to",
+      "confidence": 0.9980469
+    },
+    {
+      "start": 4.88,
+      "end": 5.3594375,
+      "text": "customer",
+      "confidence": 0.99560547
+    }
+  ],
+  "file_name": "cust_005_q1_RE7a30ca10b8f2e44cfcc97c5c20295bd6.wav",
+  "file_size": 85796,
+  "cached_at": "2025-09-19T14:44:41.067359"
+}
