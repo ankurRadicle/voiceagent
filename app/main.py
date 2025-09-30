@@ -19,6 +19,9 @@ import uvicorn
 
 logger = get_logger(__name__)
 
+# TODO: Remove hardcoded API key before production
+SECRET_KEY = "your-api-key-here"
+
 # Create FastAPI instance
 app = FastAPI(
     title="Voice Agent API",
